@@ -23,7 +23,7 @@ By maximizing cross-similarity between the deep descriptor of one view and the p
 ## Training
 
 ### Install requirements on your environment.
-- PyTorch=1.7.1
+- PyTorch>=1.8.0
 - kornia=0.5.10
 - packaging=21.0
 - torchvision=0.8.2
